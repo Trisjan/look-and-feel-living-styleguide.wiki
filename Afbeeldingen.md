@@ -5,3 +5,4 @@
 ![image](https://user-images.githubusercontent.com/61830362/201622802-633bb0d8-80b9-4154-a204-6b2c72bb8653.png)
 ![](https://fouadtaissate.github.io/visual-thinking/3fases.png)
 ![](https://fouadtaissate.github.io/visual-thinking/sketch1.png)
+![](https://fouadtaissate.github.io/visual-thinking/charley.png)
