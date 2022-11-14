@@ -23,6 +23,16 @@
 ![image](https://user-images.githubusercontent.com/74552944/201624575-6aef1ed2-0d68-46df-b6ec-01b4fdbe2f7f.png)
 ![image](https://user-images.githubusercontent.com/74552944/201624611-6dcbb3c0-9798-4819-950e-63b488abd0ed.png)
 ![image](https://user-images.githubusercontent.com/74552944/201624638-0fe0ca4f-f272-460f-9c9f-6be7286867a5.png)
+![image](https://user-images.githubusercontent.com/74552944/201652712-8363635a-484d-4a8d-8bae-75552c083be0.png)
+![image](https://user-images.githubusercontent.com/74552944/201652884-f08e786b-02b3-4e19-ba57-bc490fa7d7fa.png)
+![image](https://user-images.githubusercontent.com/74552944/201653379-33e00d92-33cd-4ef0-b6b5-750d4267299f.png)
+![image](https://user-images.githubusercontent.com/74552944/201653496-25861c48-c101-42e3-a337-56e64781ee2f.png)
+![image](https://user-images.githubusercontent.com/74552944/201653527-8d7d596b-cea8-4e1f-aa3f-49df199bc531.png)
+![image](https://user-images.githubusercontent.com/74552944/201653586-41c3567e-3c41-4802-a458-130de13e460a.png)
+![image](https://user-images.githubusercontent.com/74552944/201653605-532cfd4b-128c-49f4-82c9-b541ef3964cd.png)
+![image](https://user-images.githubusercontent.com/74552944/201653632-337248dd-a9a2-4519-b892-92f656367155.png)
+![image](https://user-images.githubusercontent.com/74552944/201653662-a702e5bc-ab74-47b5-a14e-72fa1422f0f5.png)
+
 
 # Icoontjes
 <details>
