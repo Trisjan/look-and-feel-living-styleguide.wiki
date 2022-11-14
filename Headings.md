@@ -5,3 +5,5 @@
 <br>
 <br>
 Overeenkomsten: kleur, grootte, letterafstand, font-weight.
+
+Styleguide 1rem = 20px?
