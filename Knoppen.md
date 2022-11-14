@@ -10,3 +10,4 @@
 <img width="189" alt="Scherm­afbeelding 2022-11-14 om 10 31 53" src="https://user-images.githubusercontent.com/90189679/201625330-73ba8d8c-5105-45d8-914c-24b006d93de9.png">
 <img width="242" alt="Scherm­afbeelding 2022-11-14 om 10 31 30" src="https://user-images.githubusercontent.com/90189679/201625334-17896df8-5a7b-46d8-8ed9-69ebe412e33e.png">
 <img width="135" alt="Scherm­afbeelding 2022-11-14 om 10 31 17" src="https://user-images.githubusercontent.com/90189679/201625342-8ae96195-7c5c-4735-adc6-562a22b2c95b.png">
+![image](https://user-images.githubusercontent.com/112857131/201637216-6ea31ee2-5d68-43ad-bb6d-b4b1857137ec.png)
