@@ -3,10 +3,10 @@
 
 ***
 ## Nav
-![image](https://user-images.githubusercontent.com/112861116/201621972-a240ccfc-54b1-4694-a2b9-5a17ea764ab1.png)
 
 ***
 ## Main
 
 ***
 ## Footer
+<img width="1426" alt="image" src="https://user-images.githubusercontent.com/112860051/201622113-d53a4996-b530-44b8-a2ca-b53cef2864d1.png">
