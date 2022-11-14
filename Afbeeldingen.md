@@ -6,3 +6,6 @@
 ![](https://fouadtaissate.github.io/visual-thinking/3fases.png)
 ![](https://fouadtaissate.github.io/visual-thinking/sketch1.png)
 ![](https://fouadtaissate.github.io/visual-thinking/charley.png)
+![image](https://user-images.githubusercontent.com/61830362/201623522-9bb4ff3e-c662-4dd6-96cc-fef1192148c2.png)
+![image](https://user-images.githubusercontent.com/61830362/201623567-f9a39f96-5969-4bf5-92b0-e5b50aad6216.png)
+![image](https://user-images.githubusercontent.com/61830362/201623604-acbd165d-5a08-4ba2-a807-fef63dc9ecf3.png)
