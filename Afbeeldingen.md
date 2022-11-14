@@ -3,3 +3,5 @@
 ![image](https://user-images.githubusercontent.com/61830362/201622741-780240c2-143b-4941-91e4-4b9188556188.png)
 ![image](https://user-images.githubusercontent.com/61830362/201622779-447c5d2a-1028-4bdd-91d4-0695a3dfd7b8.png)
 ![image](https://user-images.githubusercontent.com/61830362/201622802-633bb0d8-80b9-4154-a204-6b2c72bb8653.png)
+![](https://fouadtaissate.github.io/visual-thinking/3fases.png)
+![](https://fouadtaissate.github.io/visual-thinking/sketch1.png)
