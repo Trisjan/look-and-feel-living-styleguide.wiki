@@ -24,7 +24,7 @@
 ![image](https://user-images.githubusercontent.com/74552944/201624611-6dcbb3c0-9798-4819-950e-63b488abd0ed.png)
 ![image](https://user-images.githubusercontent.com/74552944/201624638-0fe0ca4f-f272-460f-9c9f-6be7286867a5.png)
 
-<detail>
+<details>
 <summary>
 # Icoontjes
 </summary>
@@ -48,7 +48,7 @@
 ![image](https://user-images.githubusercontent.com/74552944/201625753-2807e6e6-6cc3-47a3-b7d6-1108d662403e.png)
 ![image](https://user-images.githubusercontent.com/74552944/201625768-d89c92ff-812f-4c3e-ad0c-c510510da2e1.png)
 ![image](https://user-images.githubusercontent.com/112857131/201637635-a0b7c0b4-d1ec-4543-b19f-1db075cf3c0f.png)
-</detail>
+</details>
 
 
 # Thumbnails
