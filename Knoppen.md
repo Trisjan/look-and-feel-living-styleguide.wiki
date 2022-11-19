@@ -8,7 +8,6 @@
 <img width="70" alt="Scherm­afbeelding 2022-11-14 om 10 32 37" src="https://user-images.githubusercontent.com/90189679/201625327-b35e4464-9bbe-494e-8d2f-bdfc21c77c59.png">
 <img width="189" alt="Scherm­afbeelding 2022-11-14 om 10 31 53" src="https://user-images.githubusercontent.com/90189679/201625330-73ba8d8c-5105-45d8-914c-24b006d93de9.png">
 <img width="135" alt="Scherm­afbeelding 2022-11-14 om 10 31 17" src="https://user-images.githubusercontent.com/90189679/201625342-8ae96195-7c5c-4735-adc6-562a22b2c95b.png">
-![image](https://user-images.githubusercontent.com/112857131/201637216-6ea31ee2-5d68-43ad-bb6d-b4b1857137ec.png)
 
 
 Er is erg veel variatie in de buttons; kleur, vorm, iconen en lettertypen wijken van elkaar af*
