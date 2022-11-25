@@ -1,1 +1,5 @@
-wiki
+Analyse
+Ontwerpen
+Bouwen
+Integreren
+Testen
