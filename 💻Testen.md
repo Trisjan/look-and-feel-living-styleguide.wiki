@@ -2,3 +2,5 @@ We hebben onze pagina's verdeelt en iedereen heeft toen zelfstandig getest voord
 
 ## Lighthouse test
 ![image](https://user-images.githubusercontent.com/61830362/204263430-6fab6341-bcc5-468b-aac9-cd7f6fb25cd6.png)
+<br>
+![image](https://user-images.githubusercontent.com/112855849/204263528-ac0299e4-3c28-4391-b993-b63f81b88e3d.png)
