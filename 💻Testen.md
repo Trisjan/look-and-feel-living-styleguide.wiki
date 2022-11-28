@@ -21,4 +21,6 @@ Daar kwam dit uit
 
 ![image](https://user-images.githubusercontent.com/61830362/204264683-959065fb-500e-4d2c-afb0-f3c9da75306d.png)
 
+We hebben dus een goede hiërarchie gebruikt in de headings.
+
 ![image](https://user-images.githubusercontent.com/112855849/204264989-74e73842-0d75-40e5-a7be-9a7b96d48299.png)
