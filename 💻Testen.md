@@ -24,3 +24,5 @@ Daar kwam dit uit
 We hebben dus een goede hiërarchie gebruikt in de headings.
 
 ![image](https://user-images.githubusercontent.com/112855849/204264989-74e73842-0d75-40e5-a7be-9a7b96d48299.png)
+
+Ook hebben we de juiste landmarks gebruikt.
