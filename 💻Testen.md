@@ -26,3 +26,13 @@ We hebben dus een goede hiërarchie gebruikt in de headings.
 ![image](https://user-images.githubusercontent.com/112855849/204264989-74e73842-0d75-40e5-a7be-9a7b96d48299.png)
 
 Ook hebben we de juiste landmarks gebruikt.
+
+## Interactieve elementen
+![image](https://user-images.githubusercontent.com/61830362/204265724-0136db3a-2ccd-4ac3-881e-0fb6f74d855a.png)
+***
+
+Met een hover is te zien dat een pagina interactief is. <br>
+![image](https://user-images.githubusercontent.com/61830362/204265868-d0c590a5-324f-49b3-ad31-9515c65ebb65.png)
+***
+
+De huidige pagina is wit aangegeven. <br>
