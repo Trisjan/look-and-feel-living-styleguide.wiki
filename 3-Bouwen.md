@@ -1,6 +1,6 @@
 Voor het bouwen hebben we de taken eerlijk verdeeld.
 
-##HTML
+## HTML
 
 We hebben gebruikt gemaakt van een navbar om zo gemakkelijk door de verschillende onderwerpen te kunnen bladeren:
 
@@ -16,6 +16,6 @@ Vervolgens hebben we gebruik gemaakt van `<pre>` en `<code>` tags om de html cod
 
 ![image](https://user-images.githubusercontent.com/112857131/204618106-7ed0836b-a6ec-47fa-8cd8-ebc4e099a131.png)
 
-##CSS
+## CSS
 
 Voor css hebben we ons gehouden aan de opmaak zoals we dat hebben aangegeven in de style guide.
