@@ -1,0 +1,1 @@
+Voor deze opdracht heb ik de images pagina en de styling en de navbar gemaakt. Ik heb de living styleguide gemaakt op basis van
